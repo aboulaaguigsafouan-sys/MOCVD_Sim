@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+build/
+dist/
+Inputs/
+*.pdf
+mocvd_advanced_results.png
