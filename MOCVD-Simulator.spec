@@ -2,7 +2,7 @@
 
 
 a = Analysis(
-    ['mocvd_gui_interactive.py'],
+    ['mocvd_simulator.py'],
     pathex=[],
     binaries=[],
     datas=[],
